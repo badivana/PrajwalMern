@@ -135,7 +135,7 @@ Create a `.env` file in the [server/](file:///d:/MERN-Project/server) directory:
 ```env
 PORT=5000
 MONGODB_URI=mongodb://127.0.0.1:27017/mern_pro
-JWT_SECRET=your_super_secure_jwt_secret_key
+JWT_SECRET=your_super_secure_jwt_secret_key_
 GOOGLE_CLIENT_ID=your-google-client-id.apps.googleusercontent.com
 ```
 
